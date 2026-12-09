@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+/* Navigation */
+
+
+.site-header {
+    background-color: #1e293b;
+    padding: 20px 40px;
+}
+
+.site-header nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.site-header nav a:hover {
+    color: #2563eb;
+}
+
+/* Profile */
+
+
+.profile-card {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-card h1 {
+    color: #2563eb;
+    font-size: 30px;
+}
+
+.profile-card p {
+    color: #475569;
+    font-size: 15px;
+}
+
+.profile-card a {
+    display: inline-block;
+    background-color: #4e5971;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.profile-card a:hover {
+    background-color: #334155;
+}
+
+/* Skills */
+
+.skills {
+    background-color: white;
+    width: calc(100% - 30px);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.skills h2 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skills-grid div {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* About Me */
+
+.about-me {
+    background-color: white;
+    width: calc(100% - 30px);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.about-me h2 {
+    color: #2563eb;
+    text-align: center;
+}
+
+.about-me p {
+    color: #475569;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Projects */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.projects {
+    background-color: white;
+    width: calc(100% - 30px);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.projects h2 {
+    color: #2563eb;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.project-card h3 {
+    color: #1e293b;
+}
+
+.project-card p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* Contact */
+
+.contact {
+    background-color: white;
+    width: calc(100% - 30px);
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.contact h2 {
+    color: #2563eb;
+}
+
+.contact p {
+    color: #475569;
+}
+
+.contact a {
+    display: inline-block;
+    background-color: #4e5971;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.contact a:hover {
+    background-color: #334155;
+}
+
+/* Footer */
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .site-header {
+        padding: 20px;
+    }
+
+    .site-header nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .profile-card {
+        width: calc(100% - 30px);
+        padding: 20px;
+    }
+
+    .skills {
+        padding: 20px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects,
+    .about-me,
+    .contact {
+        padding: 20px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
